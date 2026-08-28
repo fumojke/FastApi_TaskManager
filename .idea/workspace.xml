@@ -4,7 +4,27 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="db6b06c2-4545-4f46-bf74-bad139a67b35" name="Changes" comment="initial push" />
+    <list default="true" id="db6b06c2-4545-4f46-bf74-bad139a67b35" name="Changes" comment="initial push">
+      <change afterPath="$PROJECT_DIR$/app/core/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/db/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/db/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/db/session.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/category.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repositories/category.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repositories/task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/routers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/routers/dependencies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/routers/router.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/task.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/routers/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/routers/categories.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/routers/tasks.py" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -18,7 +38,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/todo-app-frontend" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="SYNC" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -43,26 +63,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "FastAPI.FastAPI Main.executor": "Debug",
-    "FastAPI.FastApi Back.executor": "Run",
-    "Python.FastAPI Back.executor": "Run",
-    "Python.categories.executor": "Debug",
-    "Python.main.executor": "Debug",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/legio/PycharmProjects/FastApi_TaskManager",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.black.configuration.BlackFormatterConfigurable",
-    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\PyCharm 2024.2.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;FastAPI.FastAPI Main.executor&quot;: &quot;Debug&quot;,
+    &quot;FastAPI.FastApi Back.executor&quot;: &quot;Run&quot;,
+    &quot;Python.FastAPI Back.executor&quot;: &quot;Run&quot;,
+    &quot;Python.categories.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.main.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/legio/PycharmProjects/FastApi_TaskManager&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.black.configuration.BlackFormatterConfigurable&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\PyCharm 2024.2.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\legio\PycharmProjects\FastApi_TaskManager\app\db" />
+      <recent name="C:\Users\legio\PycharmProjects\FastApi_TaskManager\app" />
+    </key>
+  </component>
   <component name="RunManager" selected="FastAPI.FastApi Back">
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="FastApi_TaskManager" />
@@ -78,7 +104,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="SCRIPT_NAME" value="C:\Users\legio\PycharmProjects\FastApi_TaskManager\app\main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -141,7 +167,21 @@
       <workItem from="1787064488611" duration="7162000" />
       <workItem from="1787152330172" duration="5712000" />
       <workItem from="1787213842809" duration="13311000" />
-      <workItem from="1787229738341" duration="3316000" />
+      <workItem from="1787229738341" duration="4621000" />
+      <workItem from="1787318630235" duration="1178000" />
+      <workItem from="1787397177731" duration="1622000" />
+      <workItem from="1787414121027" duration="2263000" />
+      <workItem from="1787508674365" duration="3204000" />
+      <workItem from="1787563471659" duration="3950000" />
+      <workItem from="1787574232152" duration="3906000" />
+      <workItem from="1787582506112" duration="3001000" />
+      <workItem from="1787590228273" duration="17000" />
+      <workItem from="1787590267347" duration="828000" />
+      <workItem from="1787664429602" duration="4180000" />
+      <workItem from="1787677383426" duration="2350000" />
+      <workItem from="1787821560927" duration="3153000" />
+      <workItem from="1787921023138" duration="1510000" />
+      <workItem from="1787927881901" duration="2202000" />
     </task>
     <task id="LOCAL-00001" summary="initial push">
       <option name="closed" value="true" />
@@ -162,7 +202,7 @@
     <option name="LAST_COMMIT_MESSAGE" value="initial push" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/FastApi_TaskManager$FastApi_Back.coverage" NAME="FastApi Back Coverage Results" MODIFIED="1787243482664" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/FastApi_TaskManager$FastApi_Back.coverage" NAME="FastApi Back Coverage Results" MODIFIED="1787824374663" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/FastApi_TaskManager$categories.coverage" NAME="categories Coverage Results" MODIFIED="1787227253765" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/routers" />
     <SUITE FILE_PATH="coverage/FastApi_TaskManager$FastAPI_Back.coverage" NAME="FastAPI Back Coverage Results" MODIFIED="1786976843217" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="C:\Users\legio\PycharmProjects\FastApi_TaskManager" />
     <SUITE FILE_PATH="coverage/FastApi_TaskManager$main.coverage" NAME="main Coverage Results" MODIFIED="1787228062296" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
